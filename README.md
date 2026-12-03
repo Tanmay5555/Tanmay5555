@@ -49,7 +49,7 @@
   <tr>
     <td width="65%" valign="top">
       <p>
-        Hello! I'm <b>Tanmay Gupta</b>, a dedicated <b>Frontend Developer</b> focused on building seamless web experiences and exploring full-stack web technologies.
+        Hello! I'm <b>Tanmay Gupta</b>, a <b>Fullstack Developer</b> focused on building seamless web experiences and exploring full-stack web technologies.
       </p>
       <ul>
         <li>🎓 <b>Education:</b> B.Tech in Computer Science & Engineering (ABES Engineering College)</li>
